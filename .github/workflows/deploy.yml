@@ -4,6 +4,7 @@ on:
   push:
     branches:
       - main # O deploy roda automaticamente ao atualizar a branch main
+  workflow_dispatch:
 
 jobs:
   build-and-push:
